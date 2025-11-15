@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Story for Brandon</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./brandon.css">
+
+    <!-- 
+      This is an importmap. It's a modern, professional way 
+      to import 3D libraries (like three.js) without any build tools.
+    -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.module.js"
+        }
+      }
+    </script>
+
+</head>
+<body>
+    
+    <!-- The 3D canvas is our background -->
+    <canvas id="bg"></canvas>
+    
+    <!-- The HTML text overlays -->
+    <div id="content-container">
+        <div id="loader">Loading 3D Experience...</div>
+        
+        <div id="scene-1" class="scene-text">
+            <h1>To Brandon...</h1>
+            <p style="animation: bounce 2s infinite 1s; padding-top: 2rem;">(Scroll down to begin)</p>
+        </div>
+        
+        <div id="scene-2" class="scene-text">
+            <h2>Thanks for all the lifts.</h2>
+            <p>Rain or shine, you've always been there.</p>
+        </div>
+        
+        <div id="scene-3" class="scene-text">
+            <h2>...and all the late-night closes.</h2>
+            <p>The OG shift closing crew.</p>
+        </div>
+        
+        <div id="scene-4" class="scene-text">
+            <h2>For all the bowling and pool games...</h2>
+            <p>(Guess my sharking doesn't work on you, lol!)</p>
+        </div>
+
+        <div id="scene-5" class="scene-text">
+            <h2>And for being the hero driver.</h2>
+            <p>Seriously, that 2-hour stretch was legendary. Mad respect.</p>
+        </div>
+        
+        <div id="scene-6" class="scene-text">
+            <h2>Merry Christmas, Brandon!</h2>
+            <p>From Jed 🎄</p>
+        </div>
+    </div>
+    
+    <!-- The invisible scrollbar creator -->
+    <div id="scroll-container"></div>
+
+    <!-- The 3D JavaScript "Engine" -->
+    <script type="module" src="./brandon.js"></script>
+
+</body>
+</html>
